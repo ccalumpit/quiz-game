@@ -1,0 +1,48 @@
+<!DOCTYPE html> <!--TAB '!'-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+        <div class = "screen active" id="start-screen">
+            <h1>Quiz Time!</h1>
+            <p>Test your knowledge w these fun questions!</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+       
+        <div class = "screen " id="quiz-screen">
+           <div class = "quiz-header">
+            <h2 id="question-text">Question goes here...</h2>
+                <div class="quiz-info">
+                    <span>Question <span id="current-q">1</span> of <span id="total-q">5</span></span>
+                    <span>Score: <span id="score">0</span></span>
+                </div>
+
+           </div>
+            <div id="ans-container" class="ans-container"></div>
+            <!--answers button here-->
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+           </div>
+        </div>
+
+        <div class="screen " id="result-screen">
+            <h1>Quiz Results</h1>
+
+            <video id="result-video" src="res/roll.mp4" loop controls></video>
+
+            <div class="result-info">
+                <p>You scored <span id="final-score">0</span> out of <span id="max-score">5</span></p>
+            </div>
+            <div id="result-mes">aye!</div>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>       
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
